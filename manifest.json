@@ -1,0 +1,12 @@
+{
+  "domain": "odroid_m1s_ups",
+  "name": "ODROID M1S UPS",
+  "codeowners": ["@gaby"],
+  "config_flow": true,
+  "documentation": "https://github.com/gaby/ha-odroid-m1s-ups",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/gaby/ha-odroid-m1s-ups/issues",
+  "requirements": ["pyserial>=3.5", "pyserial-asyncio-fast>=0.13"],
+  "version": "0.6.0"
+}

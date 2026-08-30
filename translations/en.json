@@ -1,0 +1,103 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "ODROID M1S UPS kit",
+        "data": {
+          "serial_port": "Serial port",
+          "baudrate": "Baud rate"
+        }
+      },
+      "manual": {
+        "title": "Serial port path",
+        "data": {
+          "serial_port": "Path (e.g. /dev/ttyACM0)",
+          "baudrate": "Baud rate"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not communicate with the UPS kit on this port."
+    },
+    "abort": {
+      "already_configured": "This port is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "serial_port": "Serial port",
+          "baudrate": "Baud rate",
+          "scan_interval": "Polling interval (seconds)",
+          "empty_voltage_mv": "\"Empty\" voltage (mV)",
+          "full_voltage_mv": "\"Full\" voltage (mV)",
+          "low_voltage_mv": "Low battery threshold (mV)",
+          "critical_voltage_mv": "Critical battery threshold (mV)",
+          "log_file_path": "Battery log file (CSV, empty = disabled)"
+        }
+      },
+      "manual_port": {
+        "title": "Serial port path",
+        "data": {
+          "serial_port": "Path (e.g. /dev/ttyACM0)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not communicate with the UPS kit on this port."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "battery_voltage": {
+        "name": "Battery voltage"
+      },
+      "battery_percentage": {
+        "name": "Battery"
+      },
+      "charger_state": {
+        "name": "Charger state",
+        "state": {
+          "battery_removed": "Battery removed",
+          "charging": "Charging",
+          "full_charged": "Fully charged",
+          "discharging": "On battery (discharging)"
+        }
+      },
+      "reset_gpio_state": {
+        "name": "RESET GPIO state (diagnostic)",
+        "state": {
+          "high": "High",
+          "low": "Low"
+        }
+      },
+      "pwrbtn_gpio_state": {
+        "name": "PWRBTN GPIO state (diagnostic)",
+        "state": {
+          "high": "High",
+          "low": "Low"
+        }
+      }
+    },
+    "binary_sensor": {
+      "battery_low": {
+        "name": "Battery low"
+      },
+      "battery_critical": {
+        "name": "Battery critical"
+      },
+      "on_battery": {
+        "name": "On battery (mains lost)"
+      },
+      "battery_removed": {
+        "name": "Battery removed"
+      }
+    },
+    "button": {
+      "notify_poweroff": {
+        "name": "Notify UPS kit of shutdown"
+      }
+    }
+  }
+}
